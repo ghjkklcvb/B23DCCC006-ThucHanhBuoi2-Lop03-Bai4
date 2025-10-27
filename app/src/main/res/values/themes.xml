@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Theme của toàn ứng dụng -->
+    <style name="Theme.Stask" parent="Theme.AppCompat.Light.DarkActionBar">
+        <!-- Dùng theme có ActionBar để menu hiển thị -->
+        <item name="colorPrimary">#6A1B9A</item>
+        <item name="colorPrimaryDark">#4A148C</item>
+        <item name="colorAccent">#BA68C8</item>
+        <item name="android:statusBarColor">#6A1B9A</item>
+    </style>
+</resources>
